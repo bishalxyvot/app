@@ -2,6 +2,17 @@
 
 Public APK releases only. No source code in this repository.
 
+## KDS beta 1.0.43
+
+- Version: 1.0.43 (versionCode 44)
+- Package: com.xyvot.kds.beta
+- MD5: 4e3cf99aa5379182e1988e52e3e08a16
+- SHA-256: 11bacc4d9d156a28a5dc63e06205527ff016be65f6bf40430641f8d6f2c32f13
+- Server-gated kitchen access: every ticket read and action checks owner or the KDS team toggle on the server.
+- Update integrity: SHA-256, package, newer version and signing certificate verified before Install.
+- Developer options, VPN block, screen-off ring and Accept-stops-ring kept.
+- Dev update channel: https://dev.xyvot.com/kds/kds-version-beta.json
+
 ## KDS beta 1.0.42
 
 - Version: 1.0.42 (versionCode 43)
